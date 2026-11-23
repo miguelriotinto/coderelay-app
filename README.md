@@ -6,7 +6,7 @@ sessions that survive disconnects.
 
 ## Download
 
-**[Download the latest version (CodeRelay.dmg)](https://github.com/miguelriotinto/coderelay-app/releases/latest/download/CodeRelay.dmg)**
+**[Download the latest version](https://github.com/miguelriotinto/coderelay-app/releases/latest)** — `CodeRelay-<version>.dmg` under Assets
 
 Open the DMG and drag **Code[Relay]** to **Applications**. It is signed with
 Developer ID and notarized by Apple, so it opens without a Gatekeeper warning.
