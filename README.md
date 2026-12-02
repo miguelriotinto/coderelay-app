@@ -20,6 +20,10 @@
   <img src="https://img.shields.io/badge/data%20collected-none-green" alt="No data collected">
 </p>
 
+<p align="center">
+  <img src="assets/readme/hero.png" width="760" alt="Code[Relay] for Mac: a server and its sessions in the sidebar, next to Claude Code running in a relay session">
+</p>
+
 ---
 
 This repository hosts the notarized downloads of **Code[Relay] for Mac**. Code[Relay] is a small server that keeps
